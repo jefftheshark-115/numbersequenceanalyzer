@@ -1,6 +1,8 @@
-print("Enter a positive integer:")
-n = int(input())
-def collatz_sequence(n):
+c= True
+while c==True:
+ print("Enter a positive integer:")
+ n = int(input())
+ def collatz_sequence(n):
     sequence = [n]
     for _ in range(n): 
         if n % 2 == 0:
@@ -10,4 +12,5 @@ def collatz_sequence(n):
         sequence.append(n)
 
     return sequence
-print("Collatz sequence:", collatz_sequence(n))
+ print("Collatz sequence:", collatz_sequence(n))
+ c= False

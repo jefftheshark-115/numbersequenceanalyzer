@@ -1,7 +1,7 @@
 import math
 from unittest import skip
-c= True
-while c==True:
+cp= True
+while cp==True:
     print('Enter a number to check if it is prime')
     print('Enter "exit" to quit')
 
@@ -10,7 +10,7 @@ while c==True:
         print('Please enter a valid number or "exit" to quit')
         continue
     if input_number == 'exit':
-        c = False
+        cp = False
         break
  
     def is_prime_quick(n):
